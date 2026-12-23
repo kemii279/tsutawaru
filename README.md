@@ -36,7 +36,7 @@
 | いつも使っているもの | 入れ方 |
 |---|---|
 | ブラウザやアプリの Claude | [A. ファイルを登録する](#a-ファイルを登録する) |
-| Claude Code や Codex など、開発用のAI | [B. コマンドを1行打つ](#b-コマンドを1行打つ) |
+| Claude Code や Codex など、パソコンを操作できるAI | [B. AIに頼む](#b-aiに頼む)（自分で打つなら [C. コマンドを1行打つ](#c-コマンドを1行打つ)） |
 
 ### A. ファイルを登録する
 
@@ -48,7 +48,22 @@
 
 登録できないときは、設定の「Capabilities」で「Code execution and file creation」がオンかを確かめてください。スキルを使うのに必要な設定です。会社やチームの契約では、管理者が登録を止めていることがあります。
 
-### B. コマンドを1行打つ
+### B. AIに頼む
+
+次の文をコピーして、いつものAIに送ります。
+
+```text
+「tsutawaru」というスキルを入れて。
+コマンドは npx skills add kemii279/tsutawaru -g -y です。
+うまくいかないときは https://github.com/kemii279/tsutawaru のREADMEを見て、原因と直し方を教えて。
+終わったら、入れた場所を教えて。
+```
+
+AIが実行の許可を求めてきたら、コマンドが上と同じことを確かめて許可します。
+
+入れたあとにスキルが使われないときは、新しい会話を開いてください。
+
+### C. コマンドを1行打つ
 
 [Node.js](https://nodejs.org/) が入ったパソコンのターミナル（文字で命令を打つ画面）で実行します。
 
@@ -57,6 +72,8 @@ npx skills add kemii279/tsutawaru -g
 ```
 
 どのAIに入れるかを聞かれたら、使っているものを選びます。
+
+Windowsで「スクリプトの実行が無効」（running scripts is disabled）というエラーが出たら、`npx` を `npx.cmd` に変えて実行してください。更新や削除のときも同じです。
 
 ## 使い方
 
@@ -109,7 +126,7 @@ HTTPSのしくみを、わかりやすく説明して
 ## 消したいときは？
 
 - **Aで入れた場合**：[claude.ai/customize/skills/yours](https://claude.ai/customize/skills/yours) でスキルを開き、右上のスイッチをオフにします。完全に消すなら、続けて「...」→「Delete」を選びます。
-- **Bで入れた場合**：次を実行します。
+- **BかCで入れた場合**：AIに「tsutawaruスキルを消して」と頼むか、次を実行します。
 
 ```bash
 npx skills remove tsutawaru -g
@@ -118,7 +135,7 @@ npx skills remove tsutawaru -g
 ## 新しい版にするには？
 
 - **Aで入れた場合**：新しい tsutawaru.zip を登録し直します。
-- **Bで入れた場合**：次を実行します。
+- **BかCで入れた場合**：AIに「tsutawaruスキルを新しい版にして」と頼むか、次を実行します。
 
 ```bash
 npx skills update tsutawaru -g
