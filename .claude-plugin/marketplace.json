@@ -9,7 +9,7 @@
     {
       "name": "tsutawaru",
       "description": "文章をわかりやすくするスキル。説明・手順・報告・提案を、読み手がつまずかずに読める形にします",
-      "version": "0.9.0",
+      "version": "0.9.1",
       "author": {
         "name": "kemii279"
       },

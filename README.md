@@ -48,7 +48,7 @@
 
 ```text
 「tsutawaru」というスキルを入れて。
-コマンドは npx skills add kemii279/tsutawaru -g -y です。
+コマンドは npx skills@1.12.2 add kemii279/tsutawaru#v0.9.1 -g -y です。
 うまくいかないときは https://github.com/kemii279/tsutawaru のREADMEを見て、原因と直し方を教えて。
 終わったら、入れた場所を教えて。
 ```
@@ -60,8 +60,10 @@ AIが実行の許可を求めてきたら、コマンドが上の内容と同じ
 [Node.js](https://nodejs.org/) をインストールしたパソコンのターミナル（コマンドを入力する画面）で実行します。
 
 ```bash
-npx skills add kemii279/tsutawaru -g
+npx skills@1.12.2 add kemii279/tsutawaru#v0.9.1 -g
 ```
+
+コマンドには、導入する版（`#v0.9.1`）を指定しています。リポジトリの中身が後から変わった場合でも、指定した版だけを導入できるようにするためです。
 
 導入先のAIを選ぶ画面が表示されたら、使っているAIを選びます。
 
@@ -129,17 +131,13 @@ Windowsで「スクリプトの実行が無効」（running scripts is disabled�
 - **BかCで導入した場合**：AIに「tsutawaruスキルを削除して」と頼むか、次を実行します。
 
 ```bash
-npx skills remove tsutawaru -g
+npx skills@1.12.2 remove tsutawaru -g
 ```
 
 ## スキルの更新方法
 
 - **Aで導入した場合**：新しい tsutawaru.zip を登録し直します。
-- **BかCで導入した場合**：AIに「tsutawaruスキルを最新版に更新して」と頼むか、次を実行します。
-
-```bash
-npx skills update tsutawaru -g
-```
+- **BかCで導入した場合**：このREADMEの[B](#b-aiに頼む)か[C](#c-コマンドを実行する)の手順を、もう一度行います。新しい版を公開するたびに、コマンドの版の番号を書き換えています。
 
 変更の記録は [CHANGELOG.md](./CHANGELOG.md) にあります。
 
