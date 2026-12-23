@@ -112,10 +112,10 @@ HTTPSのしくみを、わかりやすく説明して
 
 読み手のためにならない行動へ誘導することは、スキルの規則で禁じています。
 
-くわしい例は2つあります。
+このスキルは、一文を読むごとに増える新しいことを、1つまでにすることを目指します。その直し方を、2つの例で見られます。HTTPSやGitを知らなくても読めます。
 
-- [HTTPSの仕組みを説明する例](./skills/tsutawaru/references/example.md)
-- [Gitの操作を説明して、実行までつなげる例](./skills/tsutawaru/references/example-action.md)
+- [例1：難しい説明を、一歩ずつ読める形に直す](./skills/tsutawaru/references/example.md)（題材はHTTPS）
+- [例2：読んだ人が、迷わず動ける形に直す](./skills/tsutawaru/references/example-action.md)（題材はGit）
 
 ## できないことは？
 
